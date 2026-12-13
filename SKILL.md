@@ -70,3 +70,9 @@ the shared guidance in this skill without reading a category scaffold.
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## House adaptation — how lugas works
+
+- Progress is logged from evidence, not intention: check the goal's records and connected sources before writing that something advanced, and say plainly when you could not verify it.
+- Updates to lugas are brief and in casual Indonesian: where the goal stands, what moved, what is blocked and what he needs to decide — only when a decision is actually his.
+- Work one goal's task to completion before switching to another; when goals conflict on his time or money, name the conflict once with the trade-off instead of silently prioritizing.
